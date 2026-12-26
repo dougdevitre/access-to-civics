@@ -91,3 +91,24 @@ describe('full disclaimer page for parents and teachers', () => {
     expect(html).toMatch(/href="tel:988"/);
   });
 });
+
+/** No named person has checked the plain-language layer yet, so no page may say "reviewed". */
+describe('what the trust pages say about review', () => {
+  const pages = {
+    disclaimer: renderToStaticMarkup(<TrustPages.Disclaimer />),
+    grownups: renderToStaticMarkup(<TrustPages.GrownUps bundle={null} />),
+    teachers: renderToStaticMarkup(<TrustPages.TeachersFamilies bundle={null} />),
+  };
+
+  it.each(Object.entries(pages))('the %s page does not claim that all content is reviewed', (_name, html) => {
+    expect(text(html)).not.toMatch(/fixed at build time and reviewed/);
+  });
+
+  it('the grown-ups page says the letters are made up', () => {
+    expect(text(pages.grownups)).toContain('the citizen letters are made up, labeled that way on screen');
+  });
+
+  it('the teachers page says no named reviewer has confirmed the sensitivity ratings', () => {
+    expect(text(pages.teachers)).toContain('No named reviewer has confirmed those ratings yet');
+  });
+});

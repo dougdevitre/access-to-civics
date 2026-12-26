@@ -10,6 +10,13 @@ import type { StateBundle } from '../game/bundle.js';
 const REPO_URL = 'https://github.com/dougdevitre/access-to-civics';
 
 /**
+ * Where adults can support the project. The payment links themselves are on that page and never
+ * in this app: a child can open the grown-ups page with one tap, and the page promises schools
+ * that the game does not link to commercial or account-required sites.
+ */
+const SUPPORT_URL = 'https://dougdevitre.org/about.html#support';
+
+/**
  * How many states have real text, named. This sentence has been hand-edited on every ingest and
  * has been briefly false in between each one, which is not a claim to leave to memory on a page
  * whose whole job is being trustworthy. It is derived from the shipped bundle instead.
@@ -190,7 +197,7 @@ export function GrownUps({ bundle }: { bundle: StateBundle | null }) {
   return (
     <article className="trust-page">
       <h1>For grown-ups: privacy, safety, and how this app works</h1>
-      <p className="eyebrow">Last updated August 2026 · applies to the web app at this address</p>
+      <p className="eyebrow">Last updated December 2026 · applies to the web app at this address</p>
 
       <p>
         Charter is a free, open-source civic education game. It is built so that the default
@@ -256,7 +263,8 @@ export function GrownUps({ bundle }: { bundle: StateBundle | null }) {
         The only outbound links in the game go to official state government sources for the
         constitutional text we cite — a state revisor, legislature, or code office. Links open behind a
         “you’re leaving Charter” notice written for kids, in a new tab, with no referrer sent.
-        We never link to commercial, advocacy, or account-required sites. Report a broken or
+        The game never links to commercial, advocacy, or account-required sites. This page, for
+        adults, also links to the project’s own website and its source code. Report a broken or
         wrong link through the repository below.
       </p>
 
@@ -369,9 +377,18 @@ export function GrownUps({ bundle }: { bundle: StateBundle | null }) {
 
       <h2>Who pays for this</h2>
       <p>
-        Charter is free and open source (MIT license). There is no revenue: nothing is sold,
-        no ads run, and no data is monetized. The project is developed in the open at the
-        repository below.
+        Charter is free and open source (MIT license), and nobody ever has to pay to use it.
+        Nothing is sold, no ads run, and no data is monetized. Doug Devitre builds it, in the
+        open, at the repository below.
+      </p>
+      <p>
+        Adults who would like to support its development can do that on his website. There is
+        nothing to pay or buy in this app.
+      </p>
+      <p>
+        <a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
+          For adults: support development at dougdevitre.org ↗
+        </a>
       </p>
 
       <p>

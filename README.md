@@ -94,9 +94,10 @@ server-side state. That posture is documented in-app (a kid-readable privacy pro
 full page for grown-ups and district reviewers) and **enforced in CI** — a privacy-regression
 gate scans every build for tracking markers, storage APIs, and non-allowlisted hosts, and
 fails the release if any appear. Reading levels, clause sensitivity review, and an axe
-accessibility scan (WCAG 2.2 AA target) are blocking gates too. External links go only to
-official government sources, behind a kid-language "you're leaving Charter" notice, with
-referrer suppression at the header level.
+accessibility scan (WCAG 2.2 AA target) are blocking gates too. External links in the
+game go only to official government sources, behind a kid-language "you're leaving Charter"
+notice, with referrer suppression at the header level. The grown-ups page also links to the
+project's own website and source code. No page links to a payment site.
 
 ## Quick start
 

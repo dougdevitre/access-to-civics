@@ -44,6 +44,8 @@ export interface Copy {
   leavingGo: string;
   leavingStay: string;
   letterHeading: string;
+  /** The writers are invented. A child has to be told so before reading the letter. */
+  letterMadeUp: string;
   letterFrom: (name: string, age: number | null) => string;
   reflectHeading: string;
   next: string;
@@ -135,6 +137,7 @@ export const COPY: Record<Band, Copy> = {
     leavingGo: 'Yes, take me there',
     leavingStay: 'Stay here',
     letterHeading: 'A letter to your convention',
+    letterMadeUp: 'We made up this letter and the person in it. It shows how a rule can change a life.',
     letterFrom: (name, age) => (age ? `From ${name}, age ${age}` : `From ${name}`),
     reflectHeading: 'Turn and talk',
     next: 'Next question',
@@ -217,6 +220,7 @@ export const COPY: Record<Band, Copy> = {
     leavingGo: 'Take me there',
     leavingStay: 'Stay here',
     letterHeading: 'Mail for the convention',
+    letterMadeUp: 'This letter and its writer are made up. They show how a rule like yours could affect someone.',
     letterFrom: (name, age) => (age ? `From ${name}, age ${age}` : `From ${name}`),
     reflectHeading: 'Before you move on',
     next: 'Next question',

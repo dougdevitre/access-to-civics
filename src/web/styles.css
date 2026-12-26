@@ -401,6 +401,8 @@ section[tabindex="-1"]:focus { outline: none; }
   */
   font-style: normal;
 }
+/* Says the writer is invented, before the letter is read. */
+.letter-note { font-size: var(--step--1); color: var(--iron); margin: .25rem 0 0; }
 .letter cite { display: block; font-size: .8rem; font-style: normal; color: var(--iron); margin-top: .5rem; }
 
 .reflect { font-size: var(--step-1); font-family: var(--font-display); }

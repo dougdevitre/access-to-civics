@@ -74,6 +74,12 @@ describe('neutral chrome copy', () => {
   }
 });
 
+describe('citizen letters', () => {
+  it.each(['8-10', '11-14'] as Band[])('tells the %s band that the writer is made up', (band) => {
+    expect(COPY[band].letterMadeUp).toMatch(/made up/);
+  });
+});
+
 describe('glossary', () => {
   it('defines every entry in kid language', () => {
     for (const entry of GLOSSARY) {

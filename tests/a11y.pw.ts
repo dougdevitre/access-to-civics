@@ -71,6 +71,8 @@ test('ages 8-10 class mode: full playthrough with mediated history card', async 
       // The dual-text layer: real words plus the grade-5 gloss.
       await expect(page.getByText('What it means:').first()).toBeVisible();
       await expect(page.getByText('A letter to your convention')).toBeVisible();
+      // The writers are invented, and a child is told so.
+      await expect(page.getByText(/We made up this letter and the person in it/)).toBeVisible();
       await expect(page.getByText('Turn and talk')).toBeVisible();
       await expectNoSeriousViolations(page, '8-10 mirror');
     }
@@ -130,6 +132,7 @@ test('ages 11-14 delegate mode: full playthrough with leaving notice', async ({ 
     }
     await expect(page.getByRole('heading', { name: 'What real states did' })).toBeVisible();
     await expect(page.getByText('Mail for the convention')).toBeVisible();
+    await expect(page.getByText(/This letter and its writer are made up/)).toBeVisible();
     if (node === 0) {
       // Real ingested text: MO Art. III §49 renders word for word, with the grade-8 gloss.
       await expect(page.getByText(/The people reserve power to propose/)).toBeVisible();

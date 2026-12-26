@@ -176,7 +176,7 @@ export function Disclaimer() {
       <h2>How this applies to Charter</h2>
       <p>
         Two of those points describe things Charter does not do. No AI service is called while a
-        child plays — every word on screen is fixed at build time and reviewed. And there is
+        child plays — every word on screen is fixed when the game is built. And there is
         nothing to type into: the game is buttons and one dropdown, so no names or other details
         can be entered. The privacy pages here describe that in full.
       </p>
@@ -238,7 +238,8 @@ export function GrownUps({ bundle }: { bundle: StateBundle | null }) {
         Charter is an installable web app. After the first load it runs from the device cache,
         so a classroom session can run with no network at all — on a Chromebook cart, with bad
         wifi, with no IT ticket. No LLM or AI service is ever called while a child uses the
-        product; all content is fixed at build time and reviewed.
+        product; all content is fixed when the game is built. “What is verified, and what is
+        not,” below, says which parts a person has checked.
       </p>
 
       <h2>Read-aloud</h2>
@@ -353,7 +354,8 @@ export function GrownUps({ bundle }: { bundle: StateBundle | null }) {
         rejects anything that does not byte-match. Until that pipeline runs for a state, the
         card says the words are pending — it never shows invented text. Game rules are
         deterministic and inspectable, decision questions present both sides with who each
-        choice helps and harms, and the citizen letters are balanced across outcomes. Charter
+        choice helps and harms, and the citizen letters are made up, labeled that way on screen,
+        and balanced across outcomes. Charter
         measures one thing, on the device only: whether players changed their vote after
         hearing the other side. It is never transmitted.
       </p>
@@ -402,7 +404,7 @@ export function TeachersFamilies({ bundle }: { bundle: StateBundle | null }) {
           <strong>Ages 8–10 (grades 3–5), about 20 minutes:</strong> whole-class mode. No
           hidden goals, no reading burden beyond short choices. The class discusses each
           question, votes together, votes again after hearing who each choice helps and
-          hurts, and reads a short citizen letter. You lead; the screen follows.
+          hurts, and reads a short made-up letter from a citizen. You lead; the screen follows.
         </li>
         <li>
           <strong>Ages 11–14 (grades 6–8), about 30–40 minutes:</strong> delegate mode.
@@ -447,7 +449,8 @@ export function TeachersFamilies({ bundle }: { bundle: StateBundle | null }) {
       <h2>Sensitive history, handled deliberately</h2>
       <p>
         Some real clauses carry hard history — property tests for voting, for example. Every
-        clause in the game carries an editorial sensitivity review. Clauses flagged
+        clause in the game carries a sensitivity rating that we set ourselves. No named
+        reviewer has confirmed those ratings yet, so please read ahead before class. Clauses flagged
         <em> historical harm</em> never render raw for ages 8–10; the class sees a note that
         says the rule has a hard history and points to you. The 11–14 band sees the same
         material inside explicit framing. You always have the room; nothing lands on a child

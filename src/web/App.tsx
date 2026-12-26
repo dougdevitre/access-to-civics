@@ -717,6 +717,7 @@ function MirrorScreen({
       {letter && (
         <section aria-labelledby="letter">
           <h2 className="eyebrow-heading" id="letter">{copy.letterHeading}</h2>
+          <p className="letter-note">{copy.letterMadeUp}</p>
           <blockquote className="letter" data-tone={letter.tone}>
             {letter.body}
             <cite>{copy.letterFrom(letter.writer_name, letter.writer_age)}</cite>

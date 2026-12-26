@@ -104,6 +104,16 @@ describe('what the trust pages say about review', () => {
     expect(text(html)).not.toMatch(/fixed at build time and reviewed/);
   });
 
+  it('the grown-ups page is the only one that mentions support, and no page links to a payment site', () => {
+    expect(text(pages.grownups)).toContain('nobody ever has to pay to use it');
+    expect(text(pages.grownups)).toContain('There is nothing to pay or buy in this app.');
+    expect(pages.grownups).toContain('href="https://dougdevitre.org/about.html#support"');
+    for (const [name, html] of Object.entries(pages)) {
+      expect(html, name).not.toMatch(/venmo|cash\.app|stripe|paypal/i);
+      if (name !== 'grownups') expect(html, name).not.toMatch(/support its development|support development/i);
+    }
+  });
+
   it('the grown-ups page says the letters are made up', () => {
     expect(text(pages.grownups)).toContain('the citizen letters are made up, labeled that way on screen');
   });

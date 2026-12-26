@@ -43,6 +43,7 @@ function officialSourceHosts() {
 const ALLOWED_HOSTS = new Set([
   ...officialSourceHosts(),
   'github.com',            // contact / source / issue reporting on the grown-ups page
+  'dougdevitre.org',       // the project's own site, linked on the grown-ups page for adults who want to support it
   'react.dev',             // React production error-decoder URLs (strings, never fetched)
   'reactjs.org',           // ditto, older React error-decoder host in the prod bundle
   'bit.ly',                // workbox debug-message doc link (a console string, never fetched)
